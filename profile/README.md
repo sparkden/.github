@@ -2,7 +2,7 @@
 
 <img src="https://sparkden.org/logo-full.png" alt="Sparkden logo" width="210" />
 <br>
-## From a kid's laptop to the live internet.
+<h1>From a kid's laptop to the live internet.</h1>
 
 A program of **[The Spark Forward Foundation, Inc.](https://sparkden.org)** · 501(c)(3) Nonprofit · EIN `42-2930302` · Free for teens (`13+`)
 
